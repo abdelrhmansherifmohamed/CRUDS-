@@ -1,0 +1,26 @@
+*,*::before,*::after{
+    box-sizing: border-box;
+     
+}
+
+body{
+    margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+span, a {
+  display: inline-block;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    width: 100%;
+}
+
+.item img{
+    height: 200px;
+    object-fit: contain;
+}

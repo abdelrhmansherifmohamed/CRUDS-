@@ -1,0 +1,95 @@
+<!-- <!DOCTYPE html> -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Days+One&display=swap" rel="stylesheet">
+
+
+
+
+
+    <title></title>
+    <link rel="shortcut icon" href="images/" type="image/x-icon">
+
+
+<link rel="stylesheet" href="./css/bootstrap.min.css">
+<link rel="stylesheet" href="./css/all.min.css">
+<link rel="stylesheet" href="./css/style.css">
+
+
+
+
+</head>
+<body>
+<div class="w-75 mx-auto  my-5">
+<div class="form-floating mb-3">
+  <input oninput="validationInputs(this)" type="text" class="form-control" id="ProductName" placeholder="name@example.com">
+    <div class="alert alert-danger p-2 mt-2 d-none">
+    User Should Enter One Char Capital And Small Chars From [2-10]
+  </div>
+  <label for="ProductName">Product Name</label>
+
+</div>
+<div class="form-floating mb-3">
+  <input oninput="validationInputs(this)" type="number" class="form-control" id="ProductPrice" placeholder="name@example.com">
+     <div class="alert alert-danger p-2 mt-2  d-none">
+    User Should Enter A Price From [10-99999]
+  </div>
+  <label for="ProductPrice">Product Price</label>
+
+</div>
+<div class="form-floating mb-3">
+  <input oninput="validationInputs(this)" list="list" type="text" class="form-control" id="ProductCategory" placeholder="name@example.com">
+   <div class="alert alert-danger p-2 mt-2  d-none">
+    User Should Choose A One Category From (Tv | Tablet | Mobile | Screen)
+  </div>
+  <label for="ProductCategory">Product Category</label>
+  
+  <datalist id="list">
+    <option value="Tv"></option>
+    <option value="Mobile"></option>
+    <option value="Screens"></option>
+    <option value="Tablet"></option>
+  </datalist>
+</div>
+<div class="form-floating mb-3">
+    <textarea oninput="validationInputs(this)" id="ProductDescription" class="form-control" placeholder="name@example.com"></textarea>
+       <div class="alert alert-danger p-2 mt-2  d-none">
+    User Should Enter Description From [1-Unlimited] Chars
+  </div>
+  <label for="ProductDescription">Product Description</label>
+
+</div>
+<div class="form-floating mb-3">
+  <input type="file" class="form-control" id="ProductImg" placeholder="name@example.com">
+  <label for="ProductImg">Upload Product Image</label>
+</div>
+<button onclick="addProduct()" class="btn btn-primary btn-lg my-3" id="add">Add Product</button>
+<button onclick="update()" class="btn btn-warning text-white btn-lg my-3 d-none" id="update">Update Product</button>
+<div class="form-floating mb-3">
+  <input oninput="search()" type="search" class="form-control" id="ProductSearch" placeholder=" Search">
+  <label for="ProductSearch">Product Search</label>
+</div>
+</div>
+
+
+<div class="container ">
+  <div class="row" id="myRow">
+   
+  </div>
+</div>
+
+
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
